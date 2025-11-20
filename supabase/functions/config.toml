@@ -1,0 +1,70 @@
+
+project_id = "otbnzdpcdeokjlhcsbce"
+[functions.send-notification-email]
+verify_jwt = false
+[functions.stripe-create-checkout]
+verify_jwt = false
+[functions.stripe-webhook]
+verify_jwt = false
+[functions.resend-webhook]
+verify_jwt = false
+[functions.admin-create-client]
+verify_jwt = false
+[functions.user-substitute]
+verify_jwt = false
+[functions.user-reassign]
+verify_jwt = false
+[functions.user-invite]
+verify_jwt = false
+[functions.user-verify-invite]
+verify_jwt = false
+[functions.admin-get-users]
+verify_jwt = false
+[functions.admin-get-user]
+verify_jwt = false
+[functions.admin-get-pending-users]
+verify_jwt = false
+[functions.nc-add-origin]
+verify_jwt = false
+[functions.company-clients-list]
+verify_jwt = false
+[functions.company-clients-upsert]
+verify_jwt = false
+[functions.resend-pending-invites]
+verify_jwt = false
+[functions.admin-clean-saas]
+verify_jwt = false
+[functions.client-backup-create]
+verify_jwt = false
+[functions.client-backup-list]
+verify_jwt = false
+[functions.client-backup-restore]
+verify_jwt = false
+[functions.client-backup-scheduler]
+verify_jwt = false
+[functions.client-restore-test-report]
+verify_jwt = false
+[functions.admin-dashboard-metrics]
+verify_jwt = false
+[functions.admin-clients-list]
+verify_jwt = false
+[functions.admin-client-bootstrap]
+verify_jwt = false
+[functions.admin-normalize-master-email]
+verify_jwt = false
+[functions.admin-resend-credentials]
+verify_jwt = false
+[functions.auth-verify-login]
+verify_jwt = false
+[functions.admin-debug-auth]
+verify_jwt = false
+[functions.admin-sync-master-auth]
+verify_jwt = false
+[functions.admin-apply-rls]
+verify_jwt = false
+[functions.admin-apply-rls-auto]
+verify_jwt = false
+[functions.admin-tenant-reset]
+verify_jwt = false
+[functions.stripe-webhook]
+verify_jwt = false
